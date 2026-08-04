@@ -5,6 +5,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>홍동우 | Backend Developer Portfolio</title>
+    <meta name="description" content="운영 환경을 이해하는 백엔드 개발자 홍동우의 포트폴리오. PHP·Python·Node.js 백엔드, OTT 미디어 처리, 쇼핑몰·예약 시스템 개발 경험과 AI 도구 활용 사례를 소개합니다.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ko_KR">
+    <meta property="og:title" content="홍동우 | Backend Developer Portfolio">
+    <meta property="og:description" content="운영 환경을 이해하는 백엔드 개발자 홍동우의 포트폴리오. 문제를 스스로 발견하고 해결하는 개발 경험을 소개합니다.">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSI2NCIgeTI9IjY0Ij48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMyNTYzZWIiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM3YzNhZWQiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNiIgZmlsbD0idXJsKCNnKSIvPjx0ZXh0IHg9IjMyIiB5PSI0MyIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI3IiBmb250LXdlaWdodD0iOTAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5IRDwvdGV4dD48L3N2Zz4=">
 
     <style>
     :root {
@@ -1242,7 +1248,7 @@
                             </ul>
                           
                             <div class="project-actions">
-                                <a href="https://nokr82.cafe24.com/saleon" target="_blank" class="project-btn">사이트 보기</a>
+                                <a href="https://nokr82.cafe24.com/saleon" target="_blank" rel="noopener" class="project-btn">사이트 보기</a>
                             </div>
                         </div>
                     </article>
@@ -1287,7 +1293,7 @@
                                 <li>운영 중 오류 대응 및 고객 요청사항 반영</li>
                             </ul>
                             <div class="project-actions">
-                                <a href="https://nokr82.cafe24.com/codingduo/shopping" target="_blank" class="project-btn">사이트 보기</a>
+                                <a href="https://nokr82.cafe24.com/codingduo/shopping" target="_blank" rel="noopener" class="project-btn">사이트 보기</a>
                             </div>
                         </div>
                     </article>
@@ -1311,7 +1317,7 @@
                                 <li>회원 · 게시판 · 배너 · 포인트 설정 · 입금 관리 기능을 포함한 관리자 대시보드 구축</li>
                             </ul>
                             <div class="project-actions">
-                                <a href="http://gwanggoya.co.kr/" target="_blank" class="project-btn">사이트 보기</a>
+                                <a href="http://gwanggoya.co.kr/" target="_blank" rel="noopener" class="project-btn">사이트 보기</a>
                             </div>
                         </div>
                     </article>
@@ -1336,7 +1342,7 @@
                                 <li>쿠폰 자동 발급 · 스탬프 리워드 시스템 개발 및 한 / 영 / 중 다국어 지원</li>
                             </ul>
                             <div class="project-actions">
-                                <a href="https://tagogayo.co.kr/" target="_blank" class="project-btn">사이트 보기</a>
+                                <a href="https://tagogayo.co.kr/" target="_blank" rel="noopener" class="project-btn">사이트 보기</a>
                             </div>
                         </div>
                     </article>
@@ -1375,7 +1381,7 @@
                                 <li>FCM · APNs 기반 푸시 알림 시스템 구축 및 iOS · Android 하이브리드 앱 스토어 배포</li>
                             </ul>
                             <div class="project-actions">
-                                <a href="https://www.play-kok.com/" target="_blank" class="project-btn">사이트 보기</a>
+                                <a href="https://www.play-kok.com/" target="_blank" rel="noopener" class="project-btn">사이트 보기</a>
                             </div>
                         </div>
                     </article>
@@ -1396,7 +1402,7 @@
                                 <li>방문자 통계 수집 및 ECharts 기반 대시보드 개발, 일 · 월 · 연별 분석 및 Excel 다운로드 기능 구현</li>
                             </ul>
                             <div class="project-actions">
-                                <a href="http://www.vmp.company/" target="_blank" class="project-btn">사이트 보기</a>
+                                <a href="http://www.vmp.company/" target="_blank" rel="noopener" class="project-btn">사이트 보기</a>
                             </div>
                         </div>
                     </article>
@@ -1434,7 +1440,7 @@
                                 <li>PlayKok 플랫폼과 통합 로그인 연동, 공통 DB 모듈 · 인증 시스템 구축으로 유지보수 효율화</li>
                             </ul>
                             <div class="project-actions">
-                                <a href="http://play-block.com/" target="_blank" class="project-btn">사이트 보기</a>
+                                <a href="http://play-block.com/" target="_blank" rel="noopener" class="project-btn">사이트 보기</a>
                             </div>
                         </div>
                     </article>
@@ -1455,7 +1461,7 @@
                                 <li>콘텐츠 페이지 유지보수</li>
                             </ul>
                             <div class="project-actions">
-                                <a href="http://www.darich.co.kr/" target="_blank" class="project-btn">사이트 보기</a>
+                                <a href="http://www.darich.co.kr/" target="_blank" rel="noopener" class="project-btn">사이트 보기</a>
                             </div>
                         </div>
                     </article>
