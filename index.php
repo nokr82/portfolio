@@ -568,6 +568,74 @@
     .exp-row.result .exp-label { background: #f0fdf4; color: #16a34a; }
     .exp-row p { color: var(--muted); font-size: 0.91rem; line-height: 1.75; }
 
+    /* ── Dev Demo ────────────────────────────── */
+    .dev-demo { background: var(--section); }
+
+    .demo-grid {
+        display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px;
+    }
+    .demo-card {
+        background: var(--white); border: 1px solid var(--line);
+        border-radius: var(--radius); padding: 30px;
+    }
+    .demo-tag {
+        display: inline-block; color: var(--primary);
+        font-size: 0.78rem; font-weight: 900;
+        margin-bottom: 10px; letter-spacing: 0.06em; text-transform: uppercase;
+    }
+    .demo-card h3 { font-size: 1.2rem; margin-bottom: 10px; letter-spacing: -0.02em; }
+    .demo-desc { color: var(--muted); line-height: 1.8; font-size: 0.9rem; margin-bottom: 22px; }
+
+    .demo-toggle { display: flex; gap: 8px; margin-bottom: 18px; }
+    .demo-toggle-btn {
+        flex: 1; padding: 10px; border-radius: 12px;
+        border: 1px solid var(--line); background: var(--section);
+        color: var(--muted); font-weight: 800; font-size: 0.86rem;
+        cursor: pointer; transition: 0.2s;
+    }
+    .demo-toggle-btn.active {
+        background: var(--primary); border-color: var(--primary); color: var(--white);
+    }
+
+    .explain-table {
+        display: grid; grid-template-columns: repeat(2, 1fr);
+        gap: 10px; margin-bottom: 20px;
+        background: var(--bg); border-radius: 14px; padding: 16px 18px;
+        font-family: "SFMono-Regular", Consolas, monospace; font-size: 0.82rem;
+    }
+    .explain-table div { color: #94a3b8; }
+    .explain-table strong { display: block; color: #e2e8f0; font-weight: 700; margin-top: 2px; }
+
+    .demo-bars { display: grid; gap: 12px; }
+    .demo-bar-row { display: grid; grid-template-columns: 74px 1fr 64px; align-items: center; gap: 10px; }
+    .demo-bar-label { font-size: 0.82rem; color: var(--muted); }
+    .demo-bar-track { height: 8px; border-radius: 999px; background: var(--section); overflow: hidden; }
+    .demo-bar-fill {
+        height: 100%; border-radius: 999px; background: var(--primary);
+        transition: width 0.5s ease;
+    }
+    .demo-bar-value { font-size: 0.82rem; font-weight: 800; text-align: right; color: var(--text); }
+
+    .demo-field { margin-bottom: 14px; }
+    .demo-field label {
+        display: block; font-size: 0.82rem; color: var(--muted);
+        font-weight: 700; margin-bottom: 6px;
+    }
+    .demo-field select, .demo-field input {
+        width: 100%; padding: 11px 14px; border-radius: 12px;
+        border: 1px solid var(--line); font-size: 0.92rem;
+        font-family: inherit; color: var(--text); background: var(--white);
+    }
+    .demo-check-btn { width: 100%; margin-top: 4px; cursor: pointer; }
+
+    .demo-result {
+        margin-top: 18px; padding: 16px 18px; border-radius: 14px;
+        font-size: 0.88rem; line-height: 1.7; display: none;
+    }
+    .demo-result.show { display: block; }
+    .demo-result.match { background: #f0fdf4; color: #166534; border: 1px solid #bbf7d0; }
+    .demo-result.mismatch { background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; }
+
     /* ── Animations ──────────────────────────── */
     .fade-up {
         opacity: 0; transform: translateY(28px);
@@ -608,7 +676,7 @@
 
     /* ── Responsive ──────────────────────────── */
     @media (max-width: 980px) {
-        .hero-grid, .about-grid, .why-grid, .skills-grid, .project-grid, .ai-grid, .exp-grid {
+        .hero-grid, .about-grid, .why-grid, .skills-grid, .project-grid, .ai-grid, .exp-grid, .demo-grid {
             grid-template-columns: 1fr;
         }
         .hero { padding: 130px 0 80px; }
@@ -628,7 +696,7 @@
         .stat-num { font-size: 1.6rem; }
         .ai-highlight { flex-direction: column; text-align: center; }
         .profile-card, .about-summary, .point-card,
-        .skill-card, .project-content, .contact-card { padding: 22px; }
+        .skill-card, .project-content, .contact-card, .demo-card { padding: 22px; }
         .project-image { height: 210px; }
     }
     </style>
@@ -642,6 +710,7 @@
             <ul class="nav-menu">
                 <li><a href="#about">소개</a></li>
                 <li><a href="#experience">경험</a></li>
+                <li><a href="#demo">데모</a></li>
                 <li><a href="#ai">AI 활용</a></li>
                 <li><a href="#skills">기술</a></li>
                 <li><a href="#projects">프로젝트</a></li>
@@ -964,6 +1033,69 @@
                             <span class="exp-label">성과</span>
                             <p>쿼리 실행 속도 개선, 데이터 조회 성능 향상 및 서버 부하 감소</p>
                         </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Dev Demo -->
+        <section class="dev-demo" id="demo">
+            <div class="container">
+                <div class="section-head">
+                    <span class="label">Live Demo</span>
+                    <h2>경험을 직접 확인해보세요</h2>
+                    <p>위 경험 섹션에서 설명한 문제 해결 사례 중 두 가지를 직접 조작해볼 수 있도록 재현했습니다. 실제 로직을 단순화한 시뮬레이션입니다.</p>
+                </div>
+
+                <div class="demo-grid">
+
+                    <div class="demo-card fade-up">
+                        <span class="demo-tag">쿼리 최적화</span>
+                        <h3>커버링 인덱스 적용 전후 비교</h3>
+                        <p class="demo-desc">추천인 조회 쿼리에 커버링 인덱스를 적용해 불필요한 테이블 접근을 제거했던 경험을 EXPLAIN 결과 기준으로 재현했습니다.</p>
+
+                        <div class="demo-toggle">
+                            <button type="button" class="demo-toggle-btn active" data-query="before">인덱스 없음</button>
+                            <button type="button" class="demo-toggle-btn" data-query="after">커버링 인덱스</button>
+                        </div>
+
+                        <div class="explain-table" id="explainTable"></div>
+
+                        <div class="demo-bars">
+                            <div class="demo-bar-row">
+                                <span class="demo-bar-label">스캔 행 수</span>
+                                <div class="demo-bar-track"><div class="demo-bar-fill" id="rowsBar"></div></div>
+                                <span class="demo-bar-value" id="rowsValue"></span>
+                            </div>
+                            <div class="demo-bar-row">
+                                <span class="demo-bar-label">실행 시간</span>
+                                <div class="demo-bar-track"><div class="demo-bar-fill" id="timeBar"></div></div>
+                                <span class="demo-bar-value" id="timeValue"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="demo-card fade-up">
+                        <span class="demo-tag">운영 자동화</span>
+                        <h3>항공편 시간 자동 검증</h3>
+                        <p class="demo-desc">공항밴 예약 시 고객이 입력한 시간과 실제 항공편 시간을 비교해 불일치를 자동으로 감지했던 기능을 재현했습니다.</p>
+
+                        <div class="demo-field">
+                            <label for="flightSelect">항공편 선택</label>
+                            <select id="flightSelect">
+                                <option value="KE123" data-time="10:30">KE123 · 인천 → 제주</option>
+                                <option value="7C456" data-time="14:05">7C456 · 김포 → 부산</option>
+                                <option value="TW789" data-time="18:20">TW789 · 인천 → 후쿠오카</option>
+                            </select>
+                        </div>
+                        <div class="demo-field">
+                            <label for="customerTime">고객이 예약 시 입력한 시간</label>
+                            <input type="time" id="customerTime" value="10:45">
+                        </div>
+                        <button type="button" class="btn btn-primary demo-check-btn" id="flightCheckBtn">시간 검증하기</button>
+
+                        <div class="demo-result" id="flightResult"></div>
                     </div>
 
                 </div>
@@ -1402,6 +1534,57 @@
             if (e.target.closest('a')) return;
             if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); }
         });
+    });
+
+    // 쿼리 최적화 데모 (EXPLAIN 결과 재현)
+    const explainData = {
+        before: { type: 'ALL', key: 'NULL', rows: '128,540', extra: 'Using where; Using filesort', rowsRaw: 128540, time: 842 },
+        after: { type: 'ref', key: 'idx_referrer_covering', rows: '312', extra: 'Using index', rowsRaw: 312, time: 18 }
+    };
+    const explainTable = document.getElementById('explainTable');
+    const rowsBar = document.getElementById('rowsBar');
+    const timeBar = document.getElementById('timeBar');
+    const rowsValue = document.getElementById('rowsValue');
+    const timeValue = document.getElementById('timeValue');
+    const maxRows = explainData.before.rowsRaw;
+    const maxTime = explainData.before.time;
+
+    const renderExplain = key => {
+        const d = explainData[key];
+        explainTable.innerHTML = `
+            <div>type<strong>${d.type}</strong></div>
+            <div>key<strong>${d.key}</strong></div>
+            <div>rows<strong>${d.rows}</strong></div>
+            <div>Extra<strong>${d.extra}</strong></div>
+        `;
+        rowsBar.style.width = (d.rowsRaw / maxRows * 100) + '%';
+        timeBar.style.width = (d.time / maxTime * 100) + '%';
+        rowsValue.textContent = d.rows;
+        timeValue.textContent = d.time + 'ms';
+    };
+    document.querySelectorAll('.demo-toggle-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+            document.querySelectorAll('.demo-toggle-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            renderExplain(btn.dataset.query);
+        });
+    });
+    renderExplain('before');
+
+    // 항공편 시간 자동 검증 데모
+    const flightSelect = document.getElementById('flightSelect');
+    const customerTime = document.getElementById('customerTime');
+    const flightResult = document.getElementById('flightResult');
+    const toMinutes = t => { const [h, m] = t.split(':').map(Number); return h * 60 + m; };
+    document.getElementById('flightCheckBtn').addEventListener('click', () => {
+        const actual = flightSelect.selectedOptions[0].dataset.time;
+        const input = customerTime.value;
+        if (!input) return;
+        const diff = Math.abs(toMinutes(input) - toMinutes(actual));
+        flightResult.className = 'demo-result show ' + (diff === 0 ? 'match' : 'mismatch');
+        flightResult.textContent = diff === 0
+            ? `입력하신 시간이 실제 항공편 시간(${actual})과 일치합니다.`
+            : `입력하신 시간과 실제 항공편 시간(${actual})이 ${diff}분 차이납니다. 예약 단계에서 확인이 필요합니다.`;
     });
 
     const observer = new IntersectionObserver(entries => {
